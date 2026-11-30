@@ -23,11 +23,11 @@
     },
     "Comics News": {
       "initialized": true,
-      "last_message_id": 1051
+      "last_message_id": 1060
     },
     "@TheSportsNewsroom": {
       "initialized": true,
-      "last_message_id": 665
+      "last_message_id": 668
     },
     "@HistoryNewsroom": {
       "initialized": true,
@@ -38,6 +38,6 @@
       "last_message_id": 1226
     }
   },
-  "footer_message_id": 10612,
-  "footer_photo": "promo-05.png"
+  "footer_message_id": 10625,
+  "footer_photo": "promo-01.png"
 }
