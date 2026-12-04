@@ -11,7 +11,7 @@
     },
     "@TheTechNewsroom": {
       "initialized": true,
-      "last_message_id": 1506
+      "last_message_id": 1512
     },
     "@EntertainmentNewsroom": {
       "initialized": true,
@@ -19,7 +19,7 @@
     },
     "@ScienceNewsroom": {
       "initialized": true,
-      "last_message_id": 1302
+      "last_message_id": 1308
     },
     "Comics News": {
       "initialized": true,
@@ -38,6 +38,6 @@
       "last_message_id": 1295
     }
   },
-  "footer_message_id": 10912,
-  "footer_photo": "promo-04.png"
+  "footer_message_id": 10925,
+  "footer_photo": "promo-02.png"
 }
