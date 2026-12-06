@@ -27,7 +27,7 @@
     },
     "@TheSportsNewsroom": {
       "initialized": true,
-      "last_message_id": 681
+      "last_message_id": 684
     },
     "@HistoryNewsroom": {
       "initialized": true,
@@ -38,6 +38,6 @@
       "last_message_id": 1324
     }
   },
-  "footer_message_id": 11072,
-  "footer_photo": "promo-01.png"
+  "footer_message_id": 11076,
+  "footer_photo": "promo-04.png"
 }
