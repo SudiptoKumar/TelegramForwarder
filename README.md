@@ -1,6 +1,31 @@
-# Telegram Forwarder V1
+<div align="center">
 
-A GitHub Actions + Telethon forwarder for the Newsroom Telegram network.
+<img src=".github/assets/logo.jpg" alt="Telegram Forwarder logo" width="112" height="112" />
+
+# Telegram Forwarder
+
+**Post pass-through for the Newsroom network.**
+
+GitHub Actions and Telethon forwarder that passes posts through the Newsroom Telegram network.
+
+[![Live](https://img.shields.io/badge/Live-@NewsroomHQ-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://t.me/NewsroomHQ)
+[![Telegram%20Newsroom](https://img.shields.io/badge/Telegram%20Newsroom-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Telegram Forwarder](https://t.me/NewsroomHQ)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Telegram Forwarder desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Telegram Forwarder phone screenshot" width="300" /> |
+
+</div>
 
 ## What this project does
 
@@ -519,3 +544,56 @@ TelegramForwarder-V1/
 ```
 
 <!-- Co-authored commit for the Pair Extraordinaire achievement, with @parkerlovealex -->
+
+## Privacy and safety
+
+- Bot tokens and API keys live in GitHub Actions secrets, never in the repository.
+- Only public channel posts are published; no reader data is collected.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Runtime | GitHub Actions |
+| Language | Python |
+| Publishing | Telegram Bot API |
+| Editorial AI | Cerebras |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
+
+## Features
+
+| Feature | What it does |
+| --- | --- |
+| Discovery | Finds fresh telegram forwarder stories from trusted sources |
+| Editorial ranking | Scores and selects only high-value items |
+| Verification | Checks facts and sources before publishing |
+| Image cards | Clean photo cards with source branding |
+| Scheduling | Runs automatically on GitHub Actions |
+| Deduplication | Never repeats the same story |
+
+## How it works
+
+1. **Discover** — collect candidate stories from trusted sources.
+2. **Rank** — score relevance, freshness and materiality.
+3. **Verify** — check the facts against the source.
+4. **Publish** — post the selected stories to Telegram with image cards.
+
+## Setup
+
+Add the required secrets in GitHub Actions settings (bot token, channel and
+API keys named in the workflow file), then enable the workflow. Never commit
+secret values to the repository.
+
+## Project structure
+
+```text
+.github/workflows/   Scheduled publishing workflow
+*.py                 Discovery, ranking and publishing code
+README.md            This file
+```
+
