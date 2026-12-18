@@ -25,6 +25,7 @@ GitHub Actions and Telethon forwarder that passes posts through the Newsroom Tel
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Telegram Forwarder phone screenshot" width="300" /> |
 
+
 </div>
 
 ## What this project does
@@ -552,12 +553,11 @@ TelegramForwarder-V1/
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Runtime | GitHub Actions |
-| Language | Python |
-| Publishing | Telegram Bot API |
-| Editorial AI | Cerebras |
+- **Runtime** — GitHub Actions
+- **Language** — Python
+- **Publishing** — Telegram Bot API
+- **Editorial AI** — Cerebras
+
 
 ## Author
 
@@ -567,14 +567,13 @@ TelegramForwarder-V1/
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| Discovery | Finds fresh telegram forwarder stories from trusted sources |
-| Editorial ranking | Scores and selects only high-value items |
-| Verification | Checks facts and sources before publishing |
-| Image cards | Clean photo cards with source branding |
-| Scheduling | Runs automatically on GitHub Actions |
-| Deduplication | Never repeats the same story |
+- **Discovery** — Finds fresh telegram forwarder stories from trusted sources
+- **Editorial ranking** — Scores and selects only high-value items
+- **Verification** — Checks facts and sources before publishing
+- **Image cards** — Clean photo cards with source branding
+- **Scheduling** — Runs automatically on GitHub Actions
+- **Deduplication** — Never repeats the same story
+
 
 ## How it works
 
