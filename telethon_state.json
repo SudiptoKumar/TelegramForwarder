@@ -11,7 +11,7 @@
     },
     "@TheTechNewsroom": {
       "initialized": true,
-      "last_message_id": 1674
+      "last_message_id": 1678
     },
     "@EntertainmentNewsroom": {
       "initialized": true,
@@ -38,6 +38,6 @@
       "last_message_id": 1620
     }
   },
-  "footer_message_id": 12402,
-  "footer_photo": "promo-01.png"
+  "footer_message_id": 12407,
+  "footer_photo": "promo-02.png"
 }
