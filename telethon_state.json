@@ -3,19 +3,19 @@
   "channels": {
     "@BusinessNewsroom": {
       "initialized": true,
-      "last_message_id": 2043
+      "last_message_id": 2049
     },
     "@GamingNewsroom": {
       "initialized": true,
-      "last_message_id": 1352
+      "last_message_id": 1353
     },
     "@TheTechNewsroom": {
       "initialized": true,
-      "last_message_id": 1732
+      "last_message_id": 1738
     },
     "@EntertainmentNewsroom": {
       "initialized": true,
-      "last_message_id": 1389
+      "last_message_id": 1393
     },
     "@ScienceNewsroom": {
       "initialized": true,
@@ -23,21 +23,21 @@
     },
     "Comics News": {
       "initialized": true,
-      "last_message_id": 1206
+      "last_message_id": 1213
     },
     "@TheSportsNewsroom": {
       "initialized": true,
-      "last_message_id": 720
+      "last_message_id": 723
     },
     "@HistoryNewsroom": {
       "initialized": true,
-      "last_message_id": 1765
+      "last_message_id": 1775
     },
     "@FactsNewsroom": {
       "initialized": true,
-      "last_message_id": 1678
+      "last_message_id": 1688
     }
   },
-  "footer_message_id": 12723,
-  "footer_photo": "promo-04.png"
+  "footer_message_id": 12771,
+  "footer_photo": "promo-05.png"
 }
