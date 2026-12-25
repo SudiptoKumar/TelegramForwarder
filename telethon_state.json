@@ -3,19 +3,19 @@
   "channels": {
     "@BusinessNewsroom": {
       "initialized": true,
-      "last_message_id": 2064
+      "last_message_id": 2067
     },
     "@GamingNewsroom": {
       "initialized": true,
-      "last_message_id": 1362
+      "last_message_id": 1363
     },
     "@TheTechNewsroom": {
       "initialized": true,
-      "last_message_id": 1756
+      "last_message_id": 1758
     },
     "@EntertainmentNewsroom": {
       "initialized": true,
-      "last_message_id": 1397
+      "last_message_id": 1398
     },
     "@ScienceNewsroom": {
       "initialized": true,
@@ -38,6 +38,6 @@
       "last_message_id": 1708
     }
   },
-  "footer_message_id": 12873,
-  "footer_photo": "promo-01.png"
+  "footer_message_id": 12881,
+  "footer_photo": "promo-05.png"
 }
